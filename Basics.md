@@ -38,6 +38,7 @@ const myArray = [10, 20, 30, "Zahir"]
 // Array Variable with "setArray" Scope : 
 
 set const myArray: 10, 20, 30, "Zahir" = (Number | String)
+```
 
 ### Function
 
