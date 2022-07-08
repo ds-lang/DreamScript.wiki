@@ -10,11 +10,11 @@ write("Hello, World")
 
 ```javascript
 // in DreamScript, the Variable uses "const, var, let" Syntax to declare a Variable
-// but, you can use "set" Scope to declare a type of the Variable
-// or, if the variable is an array, use "setArray" Scope 
+// but, you can use "set" Keyword to declare a type of the Variable
+// or, if the variable is an array, use "setArray" Keyword
 // Example :
 
-// Without "set" Scope :
+// Without "set" Keyword :
 
 const myName = "Zahir"
 
@@ -23,7 +23,7 @@ var myName = "Zahir"
 let myName = "Zahir"
 
 
-// With "set" Scope :
+// With "set" Keyword :
 
 set const myName = "Zahir" = (String)
 
@@ -31,11 +31,11 @@ set var myName = "Zahir" = (String)
 
 set let myName = "Zahir" = (String)
 
-// Array Variable without "setArray" Scope : 
+// Array Variable without "setArray" Keyword : 
 
 const myArray = [10, 20, 30, "Zahir"]
 
-// Array Variable with "setArray" Scope : 
+// Array Variable with "setArray" Keyword : 
 
 set const myArray: 10, 20, 30, "Zahir" = (Number | String)
 ```
