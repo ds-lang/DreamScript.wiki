@@ -44,7 +44,7 @@ set const myArray: 10, 20, 30, "Zahir" = (Number | String)
 
 ```javascript
 func Dreamscript() {
-	writeLog("Function in Dreamscript")
+	write("Function in Dreamscript")
 }
 
 Dreamscript()
