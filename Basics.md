@@ -25,11 +25,11 @@ let myName = "Zahir"
 
 // With "set" Scope :
 
-set const myName = "Zahir" : (String)
+set const myName = "Zahir" = (String)
 
-set var myName = "Zahir" : (String)
+set var myName = "Zahir" = (String)
 
-set let myName = "Zahir" : (String)
+set let myName = "Zahir" = (String)
 
 // Array Variable without "setArray" Scope : 
 
