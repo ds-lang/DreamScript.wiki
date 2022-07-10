@@ -24,6 +24,8 @@ enum theData (
 
 ```javascript
 
+// Examples : 
+
 interface Vehicle (
   name: String,
   price: Number
@@ -38,4 +40,19 @@ write(myCars.name)
 write(myCars.price)
 
 
+```
+
+### Readonly Data
+
+```javascript
+
+// readonly data is useful for creating data that can only be retrieved, but cannot be changed
+// Examples : 
+
+readonly myData (
+  name: "Zahir"
+)
+
+myData.prop = "Jimmy"
+// Throws an Error
 ```
