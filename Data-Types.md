@@ -56,3 +56,20 @@ readonly myData (
 myData.prop = "Jimmy"
 // Throws an Error
 ```
+
+### Define
+
+```javascript
+// Define is useful for define a object with Advanced Options
+// Examples : 
+
+define myData: myObj (
+  readonly: false,
+  value: "Zahir",
+  enums: false,
+  config: true
+)
+
+
+
+```
