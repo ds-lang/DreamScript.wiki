@@ -4,9 +4,9 @@
 // Examples : 
 
 enum theData (
-  LOW,
-  MEDIUM,
-  HIGH
+  "LOW",
+  "MEDIUM",
+  "HIGH"
 )
 
 // the default value of the enums is 1
