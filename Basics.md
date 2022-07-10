@@ -135,3 +135,21 @@ every(students in scores) {
 // Ariq scored 75 points
 
 ```
+
+### Tuple
+
+```javascript
+// in DreamScript, tuple can be declared with "tuple" keyword
+// Examples : 
+
+tuple myData: String | Number = ("Zahir", 15)
+
+let [name, age] = myData
+
+write(name)
+write(age)
+
+// Output : 
+// Zahir
+// 15
+```
