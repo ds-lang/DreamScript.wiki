@@ -19,3 +19,23 @@ enum theData (
   { HIGH: 4}
 )
 ```
+
+### Interface
+
+```javascript
+
+interface Vehicle (
+  name: String,
+  price: Number
+)
+
+val myCars :
+  this.name = "Honda Jazz",
+  this.price = 5000000000
+  getInterface(Vehicle, createProperty)
+
+write(myCars.name)
+write(myCars.price)
+
+
+```
