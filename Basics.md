@@ -25,11 +25,11 @@ let myName = "Zahir"
 
 // With "set" Keyword :
 
-set const myName = "Zahir" = (String)
+set const myName = "Zahir" => (String)
 
-set var myName = "Zahir" = (String)
+set var myName = "Zahir" => (String)
 
-set let myName = "Zahir" = (String)
+set let myName = "Zahir" => (String)
 
 // Array Variable without "setArray" Keyword : 
 
@@ -37,7 +37,7 @@ const myArray = [10, 20, 30, "Zahir"]
 
 // Array Variable with "setArray" Keyword : 
 
-set const myArray: 10, 20, 30, "Zahir" = (Number | String)
+set const myArray: 10, 20, 30, "Zahir" => (Number | String)
 ```
 
 ### Function
@@ -95,7 +95,7 @@ DreamScript use every() Function to make for...of and for...in Statements easier
 ```javascript
 // For...Of Statements Examples
 
-setArray const array: 10, 20, 30 = (Number)
+setArray const array: 10, 20, 30 => (Number)
 
 every(value of array) {
   write(value);
@@ -107,7 +107,7 @@ every(value of array) {
 // 30
 
 
-set let name = "Zahir" : (String)
+set let name = "Zahir" => (String)
 
 every(value of name) {
   write(value);
